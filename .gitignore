@@ -1,0 +1,6 @@
+*.part
+build.py
+src.html
+*.bak*
+zrzuty/
+shot.py
